@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Archivos locales de datos y resultados (conserva los marcadores .gitkeep)
+datos/
+results/*
+!results/.gitkeep
+
+# Editores
+.vscode/
+.idea/
